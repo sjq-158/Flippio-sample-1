@@ -1,0 +1,28 @@
+QUIZ|Science
+Q|What is the smallest unit of Life?|Atom|Cell|Bacteria|Nucleus|1
+Q|What is the center of an Atom?|Nucleus|Nuclei|Neutron|Electron|0
+END_QUIZ
+QUIZ|Math
+Q|1 + 1 = ?|0|1|2|3|2
+END_QUIZ
+QUIZ|Pokemon
+Q|What color is Pikachu?|Yellow|Green|Blue|Red|0
+END_QUIZ
+QUIZ|Star
+Q|asdas|1|2|3|4|0
+END_QUIZ
+QUIZ|Quiz 1: Object-oriented Programming
+Q|1. Which of the following is NOT one of the four main principles of Object-Oriented Programming (OOP)?|Encapsulation|Polymorphism|Inheritance|Compilation|3
+Q|2. What does encapsulation in OOP primarily refer to?|The ability to create multiple classes with the same name|The concept of restricting access to certain details of an object's internal state|The ability to extend a class|The process of combining different objects into one class|1
+Q|3. Which OOP principle allows a class to inherit the properties and behaviors of another class?|Abstraction|Polymorphism|Inheritance|Encapsulation|2
+Q|4. Which of the following is an example of polymorphism in OOP?|Two classes having the same method names, but with different behaviors|One class extending another|Hiding internal details of a class|Using interfaces to restrict access|0
+Q|Which of the following is a benefit of using abstraction in OOP?|It allows the implementation of a class to be hidden from the user|It eliminates the need for inheritance|It allows objects to be created without defining their properties|It restricts access to a class's methods|0
+END_QUIZ
+QUIZ|Sample Quiz 1
+Q|What is Encapsulation in OOP?|Grouping related variables and functions|Hiding data and methods within classes|Inheriting behavior from other classes|Using functions as objects|1
+Q|Which principle allows code reuse in OOP?|Inheritance|Abstraction|Polymorphism|Encapsulation|0
+Q|What does Abstraction mean in OOP?|Hiding complexity and showing essential details|Using multiple classes in one object|Creating many similar methods|Combining different objects|0
+Q|What is Polymorphism in OOP?|Same method, different implementations|Combining different data types|Reusing class code|Hiding the class details|0
+Q|Which of the following is true about Inheritance?|Reusing attributes and behaviors from another class|Hiding method details|Overriding class attributes|Creating independent classes|0
+Q|What does a class define in OOP?|Object behavior and structure|Data abstraction|Polymorphic methods|Inherited properties only|0
+END_QUIZ
